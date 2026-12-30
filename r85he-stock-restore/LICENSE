@@ -1,0 +1,8 @@
+LICENSE - TO BE CHOSEN BY THE REPO OWNER BEFORE ANNOUNCING.
+
+Suggested split (same as the r85he-signalrgb project):
+- MIT for the code written for this project.
+- The bundled stock firmware image is the keyboard vendor's
+  firmware, included only so owners can restore their own
+  keyboard. All rights in the underlying vendor code belong
+  to its owner; it is not MIT-licensed.
